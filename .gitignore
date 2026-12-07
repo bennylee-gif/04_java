@@ -1,0 +1,9 @@
+# 비밀번호·API 키가 들어가는 환경변수 파일은 올리지 않는다
+.env
+.env.*
+!.env.example
+
+# 각자 GitHub 저장소가 따로 있는 하위 프로젝트 (04_java_lombok, 04_springBoot-1015)
+account/
+wonit/
+wonit.zip
